@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "settem vohita",
+      "email": "vohita05@gmail.com",
+      "password": "$2a$10$M.ncl709vPxJCvXXUcc1YO9zG/uw6Y56Kdpc1TqRphX58lOK194Tu",
+      "created_at": "2026-06-25T08:30:52.712Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "role": "Field Sales Associate",
+      "company": "Adsumore Digital Marketing",
+      "platform": "Internshala",
+      "status": "Applied",
+      "date_applied": "2026-06-23",
+      "url": "https://internshala.com/job/detail/remote-field-sales-associate-job-at-adsumore-digital-marketing1781865325",
+      "stipend": "500000 - 1200000",
+      "location": null,
+      "note": null,
+      "created_at": "2026-06-25T08:33:14.926Z",
+      "updated_at": "2026-06-25T08:33:14.926Z"
+    }
+  ]
+}
